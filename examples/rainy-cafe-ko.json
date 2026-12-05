@@ -1,0 +1,42 @@
+{
+  "title": "Rainy Alley Café",
+  "style": "cinematic photography, shot on 35mm film, Kodak Portra 400, soft natural film grain, warm amber interior light against cool blue rainy dusk, shallow depth of field, no text, no logos",
+  "scenes": [
+    {
+      "prompt": "A narrow Seoul back alley at blue-hour dusk in light rain, wet cobblestones reflecting a warm glowing window of a tiny wooden café at the end of the alley, hanging potted plants, tangled power lines overhead",
+      "caption": "밖에 비가 오나요?",
+      "duration": 2.5,
+      "motion": "zoom_in"
+    },
+    {
+      "prompt": "Close-up of raindrops running down the outside of a café window, behind the glass a blurred cozy interior with warm Edison bulbs and wooden shelves of ceramic cups, small Seoul alley café at dusk",
+      "caption": "잠깐 들어와 쉬어 가세요",
+      "duration": 2.5,
+      "motion": "pan_right"
+    },
+    {
+      "prompt": "Overhead close-up of a barista's hands pouring steamed milk into a latte, forming latte art in a handmade ceramic cup on a worn walnut counter, warm Edison bulb light, small Seoul alley café interior",
+      "caption": "한 잔 한 잔 손으로 내립니다",
+      "duration": 2.5,
+      "motion": "zoom_out"
+    },
+    {
+      "prompt": "A slice of fresh strawberry cream cake and a latte on a small round marble table beside a rain-streaked window, warm Edison bulb light, small Seoul alley café interior at dusk",
+      "caption": "매일 아침 직접 굽는 케이크",
+      "duration": 2.5,
+      "motion": "pan_left"
+    },
+    {
+      "prompt": "Cozy corner of a tiny Seoul alley café at dusk, an anonymous adult reading a paperback in a vintage armchair, seen from behind, a steaming mug on the side table, a rain-streaked window, warm Edison bulb light, wooden shelves with plants",
+      "caption": "원하는 만큼 머물러도 돼요",
+      "duration": 2.5,
+      "motion": "zoom_in"
+    },
+    {
+      "prompt": "Exterior of a tiny wooden café at the end of a narrow Seoul alley at night in light rain, warm light spilling from the open door onto wet cobblestones, a clear umbrella leaning against the doorframe, hanging potted plants",
+      "caption": "밤늦게까지 엽니다. 오늘 밤 만나요.",
+      "duration": 3.0,
+      "motion": "zoom_out"
+    }
+  ]
+}

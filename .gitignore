@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+plan.json
+plan.mp4
+plan_scenes/
+*.safetensors
